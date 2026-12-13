@@ -1,6 +1,8 @@
 """Your Fridge Light Saw Everything at 3 A.M.
 
-Writes one line from the fridge light's point of view.
+The fridge light keeps the receipts: a cold fried-chicken thigh
+eaten at 3 a.m., a dog blamed at breakfast, and now the dog and
+the light compare notes. One line, written to /output/entry.txt.
 """
 
 import os
